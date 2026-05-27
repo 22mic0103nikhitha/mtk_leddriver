@@ -183,5 +183,5 @@ static struct platform_driver mtk_led_driver = {
 module_platform_driver(mtk_led_driver);
 
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("Krishna");
+MODULE_AUTHOR("Y SAI SREE NIKHITHA");
 MODULE_DESCRIPTION("Register-Level Platform Driver");
